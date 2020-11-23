@@ -1,14 +1,15 @@
 ### [Wiki home](https://github.com/GSA/max-gov/wiki)
 
 ### How we work
-* [How we work together](#)
+- [How we work together](#)
+- [Tools we use](#)
 
 ---
 
 ### :octocat: GitHub Basics 
 - [GitHub: Getting Started](#)
 - [Working with Markdown](#)
-- [Tools we use](#)
+- [DevOps tools we use](#)
 
 ---
 
