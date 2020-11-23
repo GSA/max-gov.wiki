@@ -2,6 +2,7 @@
 
 ### How we work
 - [How we work together](#)
+- [Suggested workflow](#)
 - [Tools we use](#)
 
 ---
@@ -9,7 +10,7 @@
 ### :octocat: GitHub Basics 
 - [GitHub: Getting Started](#)
 - [Working with Markdown](#)
-- [DevOps tools we use](#)
+- [Development tools we use](#)
 
 ---
 
