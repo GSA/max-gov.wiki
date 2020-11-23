@@ -6,7 +6,7 @@
 ---
 
 ### :octocat: GitHub Basics 
-- [GitHub: Getting Started »](#)
+- [GitHub: Getting Started](#)
 - [Working with Markdown](#)
 - [Tools we use](#)
 
