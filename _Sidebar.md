@@ -4,9 +4,9 @@
 - [MAX.gov principles in detail](https://github.com/GSA/max-gov/wiki/MAX.gov-principles-in-detail)
 - [Self vs. managed services](#)
 - [Product vs. project focused](#)
-- [Adhere to Agile project/product development](#)
+- [Adhere to Agile methods](#)
 - [Open source by default](#)
-- [Adhere to TTS/18F SW development and delivery practices](#)
+- [Adhere to TTS/18F SW development practices](#)
 
 ## How we work
 - [Onboard new team members](#)
