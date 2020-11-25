@@ -9,7 +9,7 @@
 - [Adhere to TTS/18F SW development practices](#)
 
 ## How we work
-- [Onboard new team members](#)
+- [Onboarding new team members](#)
 - [Suggested workflow processes](https://github.com/GSA/max-gov/wiki/Suggested-workflow-processes)
 - [Tools we use](https://github.com/GSA/max-gov/wiki/Tools-we-use)
 - [Accessing tools we use](https://github.com/GSA/max-gov/wiki/Accessing-tools-we-use)
