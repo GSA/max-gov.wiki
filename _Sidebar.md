@@ -9,7 +9,7 @@
 
 ## How we work
 - [Onboarding new team members](#)
-- [Suggested Agile processes](https://github.com/GSA/max-gov/wiki/Suggested-workflow-processes)
+- [Suggested Agile processes](https://github.com/GSA/max-gov/wiki/Suggested-Agile-processes)
 - [Tools we use](https://github.com/GSA/max-gov/wiki/Tools-we-use)
 - [Accessing tools we use](https://github.com/GSA/max-gov/wiki/Accessing-tools-we-use)
 
