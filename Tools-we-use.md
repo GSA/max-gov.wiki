@@ -7,7 +7,7 @@ Here is a listing of tools we use and how to gain access to begin using them.
 - GitHub features
 - GitHub projects
 
-- Getting started
+- [Getting started](https://github.com/GSA/max-gov/wiki/Getting-started-with-GitHub)
 - Working with markdown
 
 ## Google calendar
