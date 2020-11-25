@@ -10,6 +10,10 @@ Here is a listing of tools we use and how to gain access to begin using them.
 - Getting started
 - Working with markdown
 
+## Google calendar
+
+## GSA Insite
+
 ## Slack
 
 Slack is a chat tool with threads in the form of channels, direct messages, and allows for keeping a history of discussions. Slack allows allows for webhook integration to various development tools and program/product management platforms triggered by events happening in these other platforms.
