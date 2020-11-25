@@ -1,7 +1,6 @@
 # [Wiki home](https://github.com/GSA/max-gov/wiki)
 
 ## MAX.gov principles
-- [MAX.gov principles in detail](https://github.com/GSA/max-gov/wiki/MAX.gov-principles-in-detail)
 - [Self vs. managed services](#)
 - [Product vs. project focused](#)
 - [Practice Agile methods](#)
