@@ -1,5 +1,5 @@
 
-(drafted on 3/19/2020)
+(drafted on 11/25/2020)
 
 -   Be respectful of those speaking
 -   Devices off or face down - unless taking notes or following the agenda
