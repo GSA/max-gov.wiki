@@ -19,7 +19,5 @@
 - [Accessing tools we use](https://github.com/GSA/max-gov/wiki/Accessing-tools-we-use)
 
 ## Platform
+- [Development processes](#)
 - [Development tools we use](#)
-- [Contributing](https://github.com/GSA/max-gov/CONTRIBUTING.md)
-- [License](https://github.com/GSA/max-gov/LICENSE.md)
-- [Code of Conduct](https://github.com/GSA/max-gov/CODE_OF_CONDUCT.md)
