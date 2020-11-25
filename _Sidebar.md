@@ -1,7 +1,7 @@
 ### [Wiki home](https://github.com/GSA/max-gov/wiki)
 
 ### How we work
-- [How we work together](#)
+- [MAX.gov principles in detail](https://github.com/GSA/max-gov/wiki/MAX.gov-principles-in-detail)
 - [Suggested workflow](#)
 - [Tools we use](#)
 
