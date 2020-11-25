@@ -4,9 +4,6 @@
 - [MAX.gov principles in detail](https://github.com/GSA/max-gov/wiki/MAX.gov-principles-in-detail)
 - [Suggested workflow processes](https://github.com/GSA/max-gov/wiki/Suggested-workflow-processes)
 - [Tools we use](https://github.com/GSA/max-gov/wiki/Tools-we-use)
-> :octocat: [GitHub basics](#)
-> > [GitHub: Getting started](#)
-> > [Working with markdown](#)
 
 ## Platform
 - [Development tools we use](#)
