@@ -13,4 +13,4 @@ Max-gov is the central repository for how this team operates and a collection po
 ## 👥 Team culture
 * [Code of conduct](https://handbook.tts.gsa.gov/code-of-conduct/)
 * [Team rules of the road](https://github.com/GSA/max-gov.gov/wiki/Team-rules-of-the-road)
-* [The team](https://github.com/GSA/max-gov.gov/wiki/Team)
+* [The team](https://github.com/GSA/max-gov/wiki/Team)
