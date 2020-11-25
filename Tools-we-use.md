@@ -1,18 +1,22 @@
 # Tools we use
 
-Here is a listing of tools we use and how to gain access to begin using them.
+Here is a listing of tools we use for creating our suite of shared services.
 
 ## GitHub
 
-- GitHub features
-- GitHub projects
+[GitHub](https://github.com/) is "how people build software." It is a product with many features for developers and non-developers alike, and is one of the most used source code versioning solutions on the market. It allows for social coding through open source software, provides integration to other development and communication platforms, provides tools for projects and developers alike, and is supported by the GSA GitHub team. Furthermore, GitHub is FedRamped which means it is a secure platform for all federal agencies to use.
 
-- [Getting started](https://github.com/GSA/max-gov/wiki/Getting-started-with-GitHub)
-- Working with markdown
+### Getting started with GitHub
+
+At first glance, GitHub can seem confusing. There are many resources on the web including GitHub.com itself for learning how to use GitHub. Here is a brief list of items for [getting started](https://github.com/GSA/max-gov/wiki/Getting-started-with-GitHub) with GitHub at GSA.
+
+### Working with markdown
+
+Most GitHub functionality (e.g., issues, PRs, wiki content) relies on the use of markdown. Markdown is an easy-to-use syntax for styling writing. More [information about markdown](https://guides.github.com/features/mastering-markdown/) is provided by GitHub and many other places on the web. 
 
 ## Google calendar
 
-## GSA Insite
+GSA uses Google enterprise including email, chat, calendar, drive, etc. Teams often use Google calendar for setting up a team calendar for communication purposes of when individuals are out of the office or when team events are occuring.
 
 ## Slack
 
@@ -29,4 +33,4 @@ Current MAX.gov Slack channels include:
 
 ## Trello
 
-## TTS Handbook
+Trello is an Agile project/product management tool allowing for the virtual creation of scrum and kanban boards. Through setting up program and multiple teams, everyone on the broader MAX.gov should be able to view each others work on these boards for a better understanding of where certain cards are in process. Developers may opt to use project boards on GitHub as they are more closely aligned with the development workflow. Teams can determine what works best for them.
