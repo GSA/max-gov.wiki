@@ -34,3 +34,5 @@ Current MAX.gov Slack channels include:
 ## Trello
 
 Trello is an Agile project/product management tool allowing for the virtual creation of scrum and kanban boards. Through setting up program and multiple teams, everyone on the broader MAX.gov should be able to view each others work on these boards for a better understanding of where certain cards are in process. Developers may opt to use project boards on GitHub as they are more closely aligned with the development workflow. Teams can determine what works best for them.
+
+Use of Trello boards should coincide with daily stand-ups, team syncs, and the like.
