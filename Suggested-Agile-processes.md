@@ -1,6 +1,6 @@
 # Team workflow
 
-This is a descriptive workflow following Agile methods. It is **not** the only way to operate, rather it offers description of events teams may use to conduct product development.
+This is a descriptive workflow following Agile methods. It is **not the only way** to operate, rather it offers description of events teams may use to conduct product development.
 
 ## Daily stand-ups
 
