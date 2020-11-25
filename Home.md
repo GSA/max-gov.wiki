@@ -7,3 +7,10 @@ MAX.gov delivers a suite of shared services applications for the federal governm
 
 ### MAX.gov central repository aka max-gov
 Max-gov is the central repository for how this team operates and a collection point for all MAX.gov products. As part of our value of being transparent, this repository is open to the world, and we welcome feedback. Please use [issues](https://github.com/GSA/max-gov/issues) to ask questions, suggest improvements, or add clarifications. 
+
+---
+
+## 👥 Team culture
+* [Code of conduct](https://handbook.tts.gsa.gov/code-of-conduct/)
+* [Team rules of the road](https://github.com/GSA/max-gov.gov/wiki/Team-rules-of-the-road)
+* [The team](https://github.com/GSA/max-gov.gov/wiki/Team)
