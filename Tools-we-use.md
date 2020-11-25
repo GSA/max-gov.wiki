@@ -16,11 +16,11 @@ Most GitHub functionality (e.g., issues, PRs, wiki content) relies on the use of
 
 ## Google calendar
 
-GSA uses Google enterprise including email, chat, calendar, drive, etc. Teams often use Google calendar for setting up a team calendar for communication purposes of when individuals are out of the office or when team events are occuring.
+GSA uses Google enterprise including email, chat, calendar, drive, etc. Teams often use Google calendar for setting up a team calendar for communication purposes when individuals are out of the office or when team events are occurring.
 
 ## Slack
 
-Slack is a chat tool with threads in the form of channels, direct messages, and allows for keeping a history of discussions. Slack allows allows for webhook integration to various development tools and program/product management platforms triggered by events happening in these other platforms.
+[Slack](https://slack.com/) is a chat tool with threads in the form of channels, direct messages, and allows for keeping a history of discussions. Slack allows allows for webhook integration to various development tools and program/product management platforms triggered by events happening in these other platforms.
 
 Current MAX.gov Slack channels include:
 
@@ -33,6 +33,6 @@ Current MAX.gov Slack channels include:
 
 ## Trello
 
-Trello is an Agile project/product management tool allowing for the virtual creation of scrum and kanban boards. Through setting up program and multiple teams, everyone on the broader MAX.gov should be able to view each others work on these boards for a better understanding of where certain cards are in process. Developers may opt to use project boards on GitHub as they are more closely aligned with the development workflow. Teams can determine what works best for them.
+[Trello](https://trello.com/) is an Agile project/product management tool allowing for the virtual creation of scrum and kanban boards. Through setting up program and multiple teams, everyone on the broader MAX.gov should be able to view each others work on these boards for a better understanding of where certain cards are in process. Developers may opt to use project boards on GitHub as they are more closely aligned with the development workflow. Teams can determine what works best for them.
 
 Use of Trello boards should coincide with daily stand-ups, team syncs, and the like.
