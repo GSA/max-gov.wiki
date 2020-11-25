@@ -5,7 +5,7 @@
 - [Product vs. project focused](#)
 - [Practice Agile methods](#)
 - [Open source by default](#)
-- [Utilize to TTS/18F development practices](#)
+- [Utilize TTS/18F development practices](#)
 
 ## How we work
 - [Onboarding new team members](#)
