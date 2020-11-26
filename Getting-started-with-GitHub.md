@@ -24,7 +24,7 @@ Include the following:
 You will get a lot of emails when you turn notifications on. To help stem the tide, you can set up a Gmail filter to automatically archive emails from `notifications@github.com`. However, you probably want to let through those emails that contain your GitHub username or are posted to a repo you're watching. Since on GitHub, each repo is considered its own mailing list, checking for that identifier is one reliable way to allow these notifications through. For example, if the repo name in GitHub is `18F/calc`, the mailing list will be `calc.18F.github.com`. You can also find this by opening an email from the desired repo, clicking the "more info" arrow in the "To" field, and copying the bracketed address in the "mailing list" field. Adding `list:(calc.18F.github.com)` to your filter's exceptions will allow any issues posted to that repo to reach your inbox.
 
 ### 4. Get added to the GSA Github org (GSA Employees only)
-Once you GitHub account is setup, send an email to `gsa-github.support@gsa.gov` to request that you be added to the GSA GitHub Org. You can also CC one of the MAX.gov program leads in case the GSA GitHub team needs approval.
+Once your GitHub account is setup, send an email to `gsa-github.support@gsa.gov` to request that you be added to the GSA GitHub Org. You can also CC one of the MAX.gov program leads in case the GSA GitHub team needs approval.
 
 ### 5. Get added to the MAX.gov repo
 
