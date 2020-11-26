@@ -9,7 +9,7 @@
 
 ## Team culture
 - [Code of conduct](https://handbook.tts.gsa.gov/code-of-conduct/)
-- [Team rules of the road](https://github.com/GSA/max-gov.gov/wiki/Team-rules-of-the-road)
+- [Team rules of the road](https://github.com/GSA/max-gov/wiki/Team-rules-of-the-road)
 - [The team](https://github.com/GSA/max-gov/wiki/Team)
 
 ## How we work
