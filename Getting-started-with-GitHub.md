@@ -23,20 +23,17 @@ Include the following:
 
 You will get a lot of emails when you turn notifications on. To help stem the tide, you can set up a Gmail filter to automatically archive emails from `notifications@github.com`. However, you probably want to let through those emails that contain your GitHub username or are posted to a repo you're watching. Since on GitHub, each repo is considered its own mailing list, checking for that identifier is one reliable way to allow these notifications through. For example, if the repo name in GitHub is `18F/calc`, the mailing list will be `calc.18F.github.com`. You can also find this by opening an email from the desired repo, clicking the "more info" arrow in the "To" field, and copying the bracketed address in the "mailing list" field. Adding `list:(calc.18F.github.com)` to your filter's exceptions will allow any issues posted to that repo to reach your inbox.
 
-### 4. Get added to the MAX.gov repo
+### 4. Get added to the GSA Github org (GSA Employees only)
+Once you GitHub account is setup, send an email to `gsa-github.support@gsa.gov` to request that you be added to the GSA GitHub Org. You can also CC one of the MAX.gov program leads in case the GSA GitHub team needs approval.
 
-Send your GitHub username to [max@gsa.gov](mailto:max@gsa.gov). We'll add you as a contributor in our repo (~24hrs). Once we do, you should receive an email. 
+### 5. Get added to the MAX.gov repo
 
-NOTE: You'll need to confirm your access to the repo here https://github.com/GSA/max-gov/invitations.
+After you receive your invite to join the GSA org on GitHub and complete this task, send your GitHub username to [max@gsa.gov](mailto:max@gsa.gov). We'll add you as a contributor to the repos you need access (~24hrs) and then you should receive a confirmation email. 
 
-### 5. Add your name to our Wiki
+### 6. Add your name to our Wiki
 We have a Wiki where we document the processes that we use to get things done as a team.
 Please add your name to the [TEAM section on the homepage of the Wiki](https://github.com/GSA/max-gov/wiki).
 
-
-### 6. Get added to the GSA Github org (GSA Employees only)
-The max.gov team will send an email to `gsa-github.support@gsa.gov` to request that you be added to the GSA GitHub Org once all the other steps are complete.
-
 ---
 
-Check out our in-depth [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow), it covers quite a lot.
+Check out 18F & Digital.gov's in-depth [GitHub Basics (Video)](https://www.youtube.com/watch?v=46T7Nbssyow), it covers quite a lot.
