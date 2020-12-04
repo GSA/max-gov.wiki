@@ -20,7 +20,7 @@ PMO Transition pages that are maintained and updated by the MAX.gov PMO transiti
 Links and documents within the PMO Transition pages to understand the transition plans, milestones, key deliverables, and communication products that have been used, to date
 
 # Recurring Weekly Meetings
-New team members will be added to the weekly internal and external meetings. Internal meetings are largely focused on the Suggested agile workflow. In each meeting, the conversations will focus on specific topics, outlined in an agenda, Kanban board, or feedback on a deliverable or product. During the meeting, notes, tasks, and actions will be discussed and captured.
+New team members will be added to the weekly internal and external meetings. Internal meetings are largely focused on the [suggested agile workflow](https://github.com/GSA/max-gov/wiki/Suggested-Agile-processes). In each meeting, the conversations will focus on specific topics, outlined in an agenda, Kanban board, or feedback on a deliverable or product. During the meeting, notes, tasks, and actions will be discussed and captured.
 
 # Continuous Collaboration 
 All team members will be collaborating throughout the project and should seek opportunities to ask questions and share input and feedback. Throughout the course of the work day, team members should consider colleague working hours, existing meetings/schedules, and priorities into account, and maximizing opportunities for this during the established meetings as part of the agile workflow. However, when scenarios arise, using Slack or email is the best opportunity to engage with colleagues.
