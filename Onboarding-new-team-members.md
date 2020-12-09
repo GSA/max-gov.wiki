@@ -14,10 +14,7 @@ New team members will meet MAX.gov program staff and colleagues who are supporti
 * Current initiatives and tasks
 
 # Building MAX.gov PMO Knowledge
-New team members should work though the following resources and artifacts to build and expand their MAX.gov and PMO knowledge:
-MAX.gov platform, including applications, capabilities, and other available information on the site
-PMO Transition pages that are maintained and updated by the MAX.gov PMO transition team
-Links and documents within the PMO Transition pages to understand the transition plans, milestones, key deliverables, and communication products that have been used, to date
+New team members should work though the resources in this wiki and the resources located in the team drive. Furthermore, there are numerous resources located on MAX.gov community pages. The resources speak to the platform, associated applications and capabilities, and offers further insight into team processes with important milestones.
 
 # Recurring Weekly Meetings
 New team members will be added to the weekly internal and external meetings. Internal meetings are largely focused on the [suggested agile workflow](https://github.com/GSA/max-gov/wiki/Suggested-Agile-processes). In each meeting, the conversations will focus on specific topics, outlined in an agenda, Kanban board, or feedback on a deliverable or product. During the meeting, notes, tasks, and actions will be discussed and captured.
