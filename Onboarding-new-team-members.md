@@ -1,5 +1,3 @@
-This page is designed to provide information and resources for new team members who join the MAX.gov PMO team.
-
 As the MAX.gov transition and the PMO continues to grow, new team members will join and bring their experiences, skill sets, knowledge base and connections to the program. Ensuring new team members have access to the resources they need and understand the culture and working norms can help them be as impactful as possible - as soon as possible.
 
 # Administrative
