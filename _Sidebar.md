@@ -17,7 +17,3 @@
 - [Suggested Agile processes](https://github.com/GSA/max-gov/wiki/Suggested-Agile-processes)
 - [Tools we use](https://github.com/GSA/max-gov/wiki/Tools-we-use)
 - [Accessing tools we use](https://github.com/GSA/max-gov/wiki/Accessing-tools-we-use)
-
-## Platform
-- [Development processes](#)
-- [Development tools we use](#)
