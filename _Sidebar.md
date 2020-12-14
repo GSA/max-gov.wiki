@@ -8,7 +8,7 @@
 - [Utilize TTS/18F development practices](#)
 
 ## Team culture
-- [Code of conduct](https://handbook.tts.gsa.gov/code-of-conduct/)
+- [TTS Code of conduct (external site)](https://handbook.tts.gsa.gov/code-of-conduct/)
 - [Team rules of the road](https://github.com/GSA/max-gov/wiki/Team-rules-of-the-road)
 - [The team](https://github.com/GSA/max-gov/wiki/Team)
 
