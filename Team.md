@@ -4,7 +4,7 @@
 
 > | Name              | Title             | Organization    |
 > | -------------     | -------------     |-------------
-> | Jeff Shultz       | Project Lead      |GSA              |
+> | Jeff Shultz       | Program Lead      |GSA              |
 > | Joe Castle        | Technical Lead    |GSA              |
 > | Kishore Kakani    | Chief Architect   |GSA              |
 > | Evan Isaacs       | PMO               |GSA              |
