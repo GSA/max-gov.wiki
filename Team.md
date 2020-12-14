@@ -9,9 +9,12 @@
 > | Kishore Kakani    | Chief Architect   |GSA              |
 > | Evan Isaacs       | PMO               |GSA              |
 > | Laurie Kontopidis | PMO               |GSA              |
-> | Mark Dronfield    | Technical Lead    |OMB              |
+> | Mark Dronfield    | Project Lead    |OMB              |
 > | James Hagen       | Technical Lead    |OMB              |
 > | Taylor Urbanski   | Technical Lead    |OMB              |
+> | Phil Lam          | FedHub-PMO        |GSA              |
+> | Jason Sawyer      | FedHub-Technical Lead  |OMB              |
+> | Jennifer Lipiew   | Technical Lead    |OMB              |
 > ***
 
 
