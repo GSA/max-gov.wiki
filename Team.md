@@ -5,16 +5,16 @@
 > | Name              | Title             | Organization    |
 > | -------------     | -------------     |-------------
 > | Jeff Shultz       | Program Lead      |GSA              |
-> | Joe Castle        | Technical Lead    |GSA              |
+> | Joseph Castle        | Technical Lead    |GSA              |
 > | Kishore Kakani    | Chief Architect   |GSA              |
-> | Evan Isaacs       | PMO               |GSA              |
-> | Laurie Kontopidis | PMO               |GSA              |
-> | Mark Dronfield    | Project Lead    |OMB              |
-> | James Hagen       | Technical Lead    |OMB              |
-> | Taylor Urbanski   | Technical Lead    |OMB              |
-> | Phil Lam          | FedHub-PMO        |GSA              |
-> | Jason Sawyer      | FedHub-Technical Lead  |OMB              |
-> | Jennifer Lipiew   | Technical Lead    |OMB              |
+> | Evan Isaacs       | PMO Support              |GSA              |
+> | Laurie Kontopidis | PMO Support              |GSA              |
+> | Phil Lam          | Identity PMO Lead & FedHub Product    |GSA       |
+> | Mark Dronfield    | Program Lead for MAX.gov    |OMB              |
+> | James Hagen       | Project Manager for MAX.gov    |OMB              |
+> | Taylor Urbanski   | Project Manager for MAX.gov    |OMB              |
+> | Jason Sawyer      | Project Manager for MAX.gov  |OMB              |
+> | Jennifer Lipiew   | Project Manager for FedHub   |TCG              |
 > ***
 
 
