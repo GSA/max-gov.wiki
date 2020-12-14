@@ -1,1 +1,1 @@
-TBD
+# Product vs project focus
