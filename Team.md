@@ -4,11 +4,11 @@
 
 > | Name              | Title             | Organization    |
 > | -------------     | -------------     |-------------
-> | Jeff Shultz       | Program Lead      |GSA              |
-> | Joseph Castle        | Technical Lead    |GSA              |
-> | Kishore Kakani    | Chief Architect   |GSA              |
-> | Evan Isaacs       | PMO Support              |GSA              |
-> | Laurie Kontopidis | PMO Support              |GSA              |
+> | Jeff Shultz       | MAX.gov Transition PMO Program Lead      |GSA              |
+> | Joseph Castle        | MAX.gov Transition PMO Technical Lead    |GSA              |
+> | Kishore Kakani    | MAX.gov Transition PMO Chief Architect   |GSA              |
+> | Evan Isaacs       | MAX.gov Transition PMO Support              |GSA              |
+> | Laurie Kontopidis | MAX.gov Transition PMO Support              |GSA              |
 > | Phil Lam          | Identity PMO Lead & FedHub Product    |GSA       |
 > | Mark Dronfield    | Program Lead for MAX.gov    |OMB              |
 > | James Hagen       | Project Manager for MAX.gov    |OMB              |
