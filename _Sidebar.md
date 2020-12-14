@@ -2,10 +2,10 @@
 
 ## MAX.gov principles
 - [Self vs. managed services](https://github.com/GSA/max-gov/wiki/Self-vs-managed-services)
-- [Product vs. project focused](#)
-- [Practice Agile methods](#)
-- [Open source by default](#)
-- [Utilize TTS/18F development practices](#)
+- [Product vs. project focus](https://github.com/GSA/max-gov/wiki/Product-vs-project-focus)
+- [Practice Agile methods](https://github.com/GSA/max-gov/wiki/Practice-Agile-methods)
+- [Open source by default](https://github.com/GSA/max-gov/wiki/Open-source-by-default)
+- [Utilize TTS development practices](https://github.com/GSA/max-gov/wiki/Utilize-TTS-development-practices)
 
 ## Team culture
 - [TTS Code of conduct (external site)](https://handbook.tts.gsa.gov/code-of-conduct/)
