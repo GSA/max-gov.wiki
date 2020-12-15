@@ -1,24 +1,24 @@
 
 # Team Roster by project
 
-## MAX.gov Transition PMO
+## GSA/TTS MAX.gov Transition PMO
 
-| Name              | Title             | Organization    |
-| -------------     | -------------     |-------------
-| Jeff Shultz       | MAX.gov Transition PMO Program Lead      |GSA              |
-| Joseph Castle        | MAX.gov Transition PMO Technical Lead    |GSA              |
-| Kishore Kakani    | MAX.gov Transition PMO Chief Architect   |GSA              |
-| Evan Isaacs       | MAX.gov Transition PMO Support              |GSA              |
-| Laurie Kontopidis | MAX.gov Transition PMO Support              |GSA              |
+| Name              | Title             
+| -------------     | -------------     
+| Jeff Shultz       | MAX.gov Transition PMO Program Lead 
+| Joseph Castle        | MAX.gov Transition PMO Technical Lead 
+| Kishore Kakani    | MAX.gov Transition PMO Chief Architect   
+| Evan Isaacs       | MAX.gov Transition PMO Support           
+| Laurie Kontopidis | MAX.gov Transition PMO Support           
 
 ## MAX.gov OMB team
 
-| Name              | Title             | Organization    |
-| -------------     | -------------     |-------------
-| Mark Dronfield    | Program Lead for MAX.gov    |OMB              |
-| James Hagen       | Project Manager for MAX.gov    |OMB              |
-| Jason Sawyer      | Project Manager for MAX.gov  |OMB              |
-| Taylor Urbanski   | Project Manager for MAX.gov    |OMB              |
+| Name              | Title             
+| -------------     | -------------     
+| Mark Dronfield    | Program Lead for MAX.gov    
+| James Hagen       | Project Manager for MAX.gov    
+| Jason Sawyer      | Project Manager for MAX.gov  
+| Taylor Urbanski   | Project Manager for MAX.gov  
 
 
 > | Phil Lam          | Identity PMO Lead & FedHub Product    |GSA       |
