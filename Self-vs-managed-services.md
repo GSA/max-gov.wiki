@@ -1,1 +1,0 @@
-# Self vs managed services
