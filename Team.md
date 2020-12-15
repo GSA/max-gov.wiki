@@ -11,7 +11,7 @@
 | Evan Isaacs       | MAX.gov Transition PMO Support           
 | Laurie Kontopidis | MAX.gov Transition PMO Support           
 
-## MAX.gov OMB team
+## OMB MAX.gov PMO
 
 | Name              | Title             
 | -------------     | -------------     
@@ -21,7 +21,11 @@
 | Taylor Urbanski   | Project Manager for MAX.gov  
 
 
-> | Phil Lam          | Identity PMO Lead & FedHub Product    |GSA       |
-> | Jennifer Lipiew   | Project Manager for FedHub   |TCG              |
+## FedHub product (new MAX Authentication)
+
+| Name              | Title             | Org
+| -------------     | -------------     | -------------
+| Phil Lam          | Identity PMO Lead & FedHub Product    |GSA       |
+| Jennifer Lipiew   | Project Manager for FedHub   |TCG              |
 
 For all questions, comments about MAX.gov please send an email to [max@gsa.gov](mailto:max@gsa.gov).
