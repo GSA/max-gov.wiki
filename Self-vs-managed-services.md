@@ -20,12 +20,12 @@ Managed services also create a change in the overall philosophy of the way a bus
 
 So many IT organizations (incl. Federal IT bureaus) are promoting managed services because it puts them on the same page as the business, essentially partnering with a managed service provider to become a complete IT department. The managed service provider becomes invested in the continued success of the customer, becoming a win-win situation for both parties.
 
-### Pros for Managed Services
+### Pros
 * Access to expertise, best practices, and world-class tools and technologies
 * The benefit of a full-time, fully staffed IT department at a fraction of the cost
 * Fixed price costs for ongoing maintenance by leveraging managed services could lower overall costs to support a system/platform as demand grows
 
-### Cons for Managed Services
+### Cons
 * Lack of transparency and control
 * Potential security risk
 * Could involve multiple layers of process and procedures, which could potentially delay implementing or provisioning services
@@ -33,7 +33,9 @@ So many IT organizations (incl. Federal IT bureaus) are promoting managed servic
 * The quality of service will entirely dependent on the skillset, and experience of the managed service provider
 * Minor changes in system requirements could incur additional costs (less customizable)
 
-## **The Self-service Solution**
+***
+
+## **The Self Service Solution**
 An organization's IT team is critical to advancing its digital transformation. But if they’re spending too much time on routine tasks—like password resets and other mundane help desk requests—you’re stuck in low gear. Despite the best efforts to be responsive to the organization’s needs, they don’t have the horsepower to lead its modernization initiatives.
 
 “Shifting left” is the first step to fast forward IT service delivery. By moving problem resolution and other activities as close as possible to the end-user, you free up resources for higher-value work—like digital transformation initiatives. A good first step is to design and develop a self-service portal that provides the greatest opportunity to shift left. By enabling end users to submit requests and track their own issues, you empower them to solve their own problems, so you don’t have to.
@@ -60,7 +62,7 @@ If an organization is ready to shift its service delivery into high gear, here a
 . Status notifications and updates
 . Automated regular system updates
 
-### Pros of Self Services
+### Pros
 * Agile and Dynamic Environment
 * Full control over settings and turnaround times
 * Complete transparency to deliver services
@@ -68,7 +70,7 @@ If an organization is ready to shift its service delivery into high gear, here a
 * Improve customer satisfaction
 * 24-hour support readily available
 
-### Cone of Self Services
+### Cons
 * Upfront Work and effort is required
 * Appropriate skillset required internally
 
