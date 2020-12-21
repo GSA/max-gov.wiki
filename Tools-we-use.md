@@ -8,7 +8,7 @@ Here is a listing of tools we use for creating our suite of shared services.
 
 ### Getting started with GitHub
 
-At first glance, GitHub can seem confusing. There are many resources on the web including GitHub.com itself for learning how to use GitHub. Here is a brief list of items for [getting started](https://github.com/GSA/max-gov/wiki/Getting-started-with-GitHub) with GitHub at GSA.
+At first glance, GitHub can seem confusing. There are many resources on the web including GitHub.com itself for learning how to use GitHub. All MAX.gov team members will be using GitHub for team and product work and should review [getting started](https://github.com/GSA/max-gov/wiki/Getting-started-with-GitHub) with GitHub at GSA.
 
 ### Working with markdown
 
