@@ -14,7 +14,7 @@ Most GitHub functionality (e.g., issues, PRs, wiki content) relies on the use of
 
 # Google calendar
 
-GSA uses Google enterprise including email, chat, calendar, drive, etc. Teams often use Google calendar for setting up a team calendar for communication purposes when individuals are out of the office or when team events are occurring.
+GSA uses Google enterprise including email, chat, calendar, drive, etc. The MAX.gov team uses a Google team calendar communication purposes when individuals are out of the office or when team events are occurring.
 
 # Slack
 
