@@ -3,6 +3,13 @@ As the MAX.gov Transition PMO continues to grow, new team members will join and 
 # Administrative
 New team members, if joining from outside GSA, should ensure they get access to GSA’s G-suite (Email, Calendar, Drive, video conferencing). Doing so will help them get [access the tools we use](https://github.com/GSA/max-gov/wiki/Accessing-tools-we-use), as well as register for MAX.gov.
 
+Specifically with the tools we use, new team members should do the following:
+- GitHub - review [Getting started with GitHub](https://github.com/GSA/max-gov/wiki/Getting-started-with-GitHub) and follow instructions for account setup and access to the GSA organization listed on GitHub.
+- Slack - review the [TTS handbook for using Slack](https://handbook.tts.gsa.gov/tools/slack/)(external site).
+- Trello - go to Trello.com and create a userID.
+
+For GitHub and Trello, email your userID and email address to maxtransition@gsa.gov to have someone add you to the max-gov team on GitHub and you to the MAX program boards on Trello. For Slack, email maxtransition@gsa.gov to have someone on the MAX.gov request your access to the TTS workspace and team platform.
+
 # Initial Meeting
 New team members will meet MAX.gov program staff and colleagues who are supporting the transition, either through engagement in existing meetings or through separate conversations. This introductory conversation will cover: 
 * Overview of MAX.gov
