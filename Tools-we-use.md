@@ -1,5 +1,3 @@
-# Tools we use
-
 Here is a listing of tools we use for creating our suite of shared services.
 
 ## GitHub
