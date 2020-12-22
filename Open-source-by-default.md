@@ -7,7 +7,7 @@ In 2016, the White House issued the [Federal Source Code Policy](https://www.whi
 
 TTS including the MAX.gov program develops software with an _open by default_ approach. This means that all software products begin with a public repository of code and supporting material unless there is documented justification not to do so.
 
-Summarily, our default position with developing applications is the following.
+Our position with developing products are the following.
 1. Develop our work in the open.
 2. Use free and open source in our projects and contribute back to the open source community.
 3. Publish publicly all source created by TTS whether developed by a GSA employee or a contractor.
