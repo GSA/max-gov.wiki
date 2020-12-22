@@ -6,7 +6,7 @@ All applications built by MAX.gov and more generally in TTS adhere to these guid
 - Programming languages - the three most common application languages are JavaScript, Python, and Ruby.
 - Version control - source code version control is completed with git and GitHub. Git assists with versioning and using standard commands while GitHub provides the environment to host code in the open. GitHub also allows for continuous integration with automated static, dependency, and accessibility testing.
 - Cloud hosting - applications utilize cloud-based hosting through Cloud.gov and Federalist. Where the TTS tools may not be a good fit, govCloud and commercial cloud solutions (e.g., AWS, Azure) are used.
-- Open source databases - applications use open source databases (e.g., PostgreSQL, MySQL).
+- Open source databases - applications take advantage of open source databases (e.g., PostgreSQL, MySQL).
 - Required meta tools - applications use Digital Analytics Program, USWDS, and Search.gov where possible and in accordance with the IDEA Act.
 - 508 compliance - government applications are required by law to be accessible by citizens and apps should use automated accessibility (a11y) tools ideally built in to the deployment process (e.g., pa11yCI).
 - Application security - internal GSA applications are required to meet regularly-timed GSA security requirements including obtaining Authorities to Operate (ATO) and Systems Security Planning (SSP). Applications being used across government will need FedRamp approval.
