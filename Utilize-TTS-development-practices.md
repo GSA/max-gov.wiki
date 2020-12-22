@@ -1,4 +1,4 @@
-[TTS](https://www.gsa.gov/about-us/organization/federal-acquisition-service/technology-transformation-services) is an open by default, cloud-first, modern software development organization. Applications are deployed with continuous improvements and automated static code, dependency, and accessibility testing, along with use of TTS meta-tools for web analytics, design, and discoverability. This section begins with specific guidelines for engineering and shipping product. It then moves to a brief section of supporting resources.
+[TTS](https://www.gsa.gov/about-us/organization/federal-acquisition-service/technology-transformation-services) is an [open by default](https://github.com/GSA/max-gov/wiki/Open-source-by-default), cloud-first, modern software development organization. Applications are deployed with continuous improvements and automated static code, dependency, and accessibility testing, along with use of TTS meta-tools for web analytics, design, and discoverability. This section begins with specific guidelines for engineering and shipping product. It then moves to a brief section of supporting resources.
 
 # Application development guidelines
 
