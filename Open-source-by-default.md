@@ -1,4 +1,7 @@
-The U.S. Federal government has a long history with computers and software, specifically with open source software (OSS). A precursor to OSS began in WWII with efforts to fight the war by calculating artillery trajectory at the Harvard Computation Laboratory. Grace Hopper and her colleagues shared code freely within the lab and among academic institutions around the world (Castle, 2020).
+The U.S. Federal government has a long history with computers and software, specifically with open source software (OSS). A precursor to OSS began in WWII with efforts to fight the war by calculating artillery trajectory at the Harvard Computation Laboratory. Grace Hopper and her colleagues shared code freely within the lab and among academic institutions around the world. OSS formally became central part of computing in the 1980s as academic and commercial institutions determined how to best work with proprietary software and data. The government followed suite with increasingly using more proprietary software to later determine OSS is useful for some operations ([Castle, 2020](https://github.com/jcastle/dissertation_publishingOSS/blob/master/Castle_JR_D_2020.pdf)). 
+
+In 2016, the White House issued the [Federal Source Code Policy](https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/memoranda/2016/m_16_21.pdf
+) directing federal agencies to 1) publish an agency source code policy, 2) update acquisition language to capture new custom code developed by contractors, and 3) create a software inventory and publish 20% as OSS.
 
 # Open source by default
 
@@ -25,18 +28,9 @@ Benefits of publishing OSS.
 
 # Additional sources:
 - [_An Organizational Analysis of Publishing the People's Code_](https://github.com/jcastle/dissertation_publishingOSS/blob/master/Castle_JR_D_2020.pdf) by Joseph Castle. 2020.
-
-# 18F Open Source Policy
-https://github.com/18F/open-source-policy
-
-# GSA Open Source Software Policy
-https://www.gsa.gov/directives-library/gsa-open-source-software-oss-policy-21071-cio
-
-# Federal Source Code Policy (M-16-21)
-https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/memoranda/2016/m_16_21.pdf
-
-# Code.gov's Ten Myths and Facts about Open Source Software (OSS)
-https://medium.com/codedotgov/ten-myths-and-facts-about-open-source-software-oss-35e8ef4a7b0f
-
-# Federal Source Code Study
-https://github.com/GSA/code-gov/blob/master/docs/FederalSourceCodeStudy/FederalSourceCodeStudy.pdf
+- [Federal Source Code Policy (M-16-21)](https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/memoranda/2016/m_16_21.pdf)
+- [GSA Open Source Software Policy](https://www.gsa.gov/directives-library/gsa-open-source-software-oss-policy-21071-cio
+)
+- [18F Open Source Policy](https://github.com/18F/open-source-policy)
+- [Code.gov's Ten Myths and Facts about Open Source Software (OSS)](https://medium.com/codedotgov/ten-myths-and-facts-about-open-source-software-oss-35e8ef4a7b0f
+)
