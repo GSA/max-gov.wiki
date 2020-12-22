@@ -10,7 +10,7 @@ TTS including the MAX.gov program develops software with an _open by default_ ap
 Our position with developing products are the following.
 1. Develop our work in the open.
 2. Use free and open source in our products and contribute back to the open source community.
-3. Publish publicly all source created by TTS whether developed by a GSA employee or a contractor.
+3. Publish publicly all source code created by TTS whether developed by a GSA employee or a contractor.
 
 We are _open by default_ because we believe it provides many benefits to our products and the public. 
 - Flexible usage - promotes transparency, prevents vendor lock-in, and allows for rapid prototyping and experimentation. Promotes modern and efficient software development with automation at reduced cost.
