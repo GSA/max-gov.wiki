@@ -5,8 +5,8 @@ All applications built for MAX.gov and more generally in TTS should adhere to th
 - Version control - source code version control is completed with git and GitHub. Git assists with using standard commands while GitHub provides the environment to host versioned code in the open. GitHub also allows for continuous integration with automated static, dependency, and accessibility testing.
 - Cloud hosting - all applications utilize cloud-based hosting through Cloud.gov and Federalist. Where the TTS tools may not be a good fit, govCloud and commercial cloud solutions (e.g., AWS, Azure) are used.
 - Required meta tools - applications use Digital Analytics Program, USWDS, and Search.gov where possible and in accordance with the IDEA Act.
-- 508 compliance - all apps are required by law to be accessible by citizens and apps should use automated accessibility (a11y) tools ideally built in to the deployment process (e.g., pa11yCI).
-- App security - all internal GSA applications will be required to meet regularly-timed GSA security requirements including obtaining Authorities to Operate (ATO) and Systems Security Planning (SSP). Applications being used across government will most likely need FedRamp approval.
+- 508 compliance - all government applications are required by law to be accessible by citizens and apps should use automated accessibility (a11y) tools ideally built in to the deployment process (e.g., pa11yCI).
+- App security - all internal GSA applications are required to meet regularly-timed GSA security requirements including obtaining Authorities to Operate (ATO) and Systems Security Planning (SSP). Applications being used across government will most likely need FedRamp approval.
 
 # TTS Handbook
 https://handbook.tts.gsa.gov/
