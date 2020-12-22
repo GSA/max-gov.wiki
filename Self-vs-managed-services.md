@@ -1,4 +1,8 @@
-# **The Managed Service Solution**
+We are a self service product delivery organization. Given newer approaches to product development with open source, cloud, and automation, we believe we are in a good position to provide a high quality dependable product at a low cost. As with most agencies, we also live with constraints of resources where providing managed services is often difficult. In certain cases, we may be able to provide both types of services with leaning towards self service.
+
+Here we describe the traditional managed service versus the newer self service approach product delivery.
+
+# The Managed Service Solution
 Managed services has become a popular buzzword in federal IT environments, but with the myriad new features and benefits it offers over traditional break-fix repair, many are still unclear about what managed services actually encompasses.
 
 * In its most simple definition, managed services give a 3rd party service provider complete responsibility for any aspect of the organization, and is often related to IT support.
@@ -33,7 +37,7 @@ So many IT organizations (incl. Federal IT bureaus) are promoting managed servic
 
 ***
 
-# **The Self Service Solution**
+# The Self Service Solution
 An organization's IT team is critical to advancing its digital transformation. But if they’re spending too much time on routine tasks—like password resets and other mundane help desk requests—you’re stuck in low gear. Despite the best efforts to be responsive to the organization’s needs, they don’t have the horsepower to lead its modernization initiatives.
 
 “Shifting left” is the first step to fast forward IT service delivery. By moving problem resolution and other activities as close as possible to the end-user, you free up resources for higher-value work—like digital transformation initiatives. A good first step is to design and develop a self-service portal that provides the greatest opportunity to shift left. By enabling end users to submit requests and track their own issues, you empower them to solve their own problems, so you don’t have to.
