@@ -1,4 +1,4 @@
-TTS is an open by default, cloud-first, modern software development organization. Furthermore, applications are deployed with continuous improvements and automated static code, dependency, and accessibility testing, along with use of TTS meta-tools for web analytics, design, and transparency. This section begins with specific guidelines for engineering and shipping product. It then moves to a brief section of supporting materials.
+TTS is an open by default, cloud-first, modern software development organization. Applications are deployed with continuous improvements and automated static code, dependency, and accessibility testing, along with use of TTS meta-tools for web analytics, design, and transparency. This section begins with specific guidelines for engineering and shipping product. It then moves to a brief section of supporting materials.
 
 # Application engineering guidelines
 
