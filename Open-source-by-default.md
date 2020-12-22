@@ -17,7 +17,7 @@ We are _open by default_ because we believe it provides many benefits to our pro
 - Community involvement - increases collaboration, sharing, and long-term sustainability.
 - Increased security - allows for continuous peer review and increased quality. "All bugs are shallow with a thousand eyes." 
 - Cost savings - ensures flexibility to rapidly change with the market and reduces reliance on proprietary code.
-- Reusability - provides transparency of the People's Code and creates economic value by reducing the burden of doing similar work. 
+- Reusability - provides transparency of the People's Code and creates economic value by reducing the burden of duplication. 
 
 # Additional sources:
 
