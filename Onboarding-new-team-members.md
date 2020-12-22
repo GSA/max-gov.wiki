@@ -1,7 +1,7 @@
 As the MAX.gov Transition PMO continues to grow, new team members will join and bring their experiences, skill sets, knowledge base and connections to the program. Ensuring new team members have access to needed resources will assist with understanding the culture and working norms of the team. These will assist team members to be as impactful as possible - as soon as possible.
 
 # Administrative
-New team members, if joining from outside GSA, should ensure they get access to GSA’s G-suite (Email, Calendar, Drive, Meet). Doing so will help them get [access the tools we use](https://github.com/GSA/max-gov/wiki/Accessing-tools-we-use), as well as register for MAX.gov.
+New team members, if joining from outside GSA, should ensure they get access to GSA’s G-suite (Email, Calendar, Drive, Meet). Doing so will help them get access the [tools we use](https://github.com/GSA/max-gov/wiki/Accessing-tools-we-use), as well as register for MAX.gov.
 
 Specifically with the tools we use, new team members should do the following:
 - GitHub - review [Getting started with GitHub](https://github.com/GSA/max-gov/wiki/Getting-started-with-GitHub) and follow instructions for account setup and access to the GSA organization listed on GitHub.
