@@ -4,7 +4,7 @@ TTS is an open by default, cloud-first, modern software development organization
 
 All applications built by MAX.gov and more generally in TTS adhere to these guidelines.
 - Programming languages - the three most common application languages are JavaScript, Python, and Ruby.
-- Version control - source code version control is completed with git and GitHub. Git assists with versioning and using standard commands while GitHub provides the environment to host code in the open. GitHub also allows for continuous integration with automated static, dependency, and accessibility testing.
+- Version control - source code version control is completed with git and GitHub. Git assists with versioning and using standard commands while GitHub provides the environment to host code in the open. GitHub also allows for continuous integration with automated static (e.g., CodeClimate), dependency (e.g., Snyk, Dependabot), and accessibility (e.g., pa11yCI) testing.
 - Cloud hosting - applications utilize cloud-based hosting through Cloud.gov and Federalist. Where the TTS tools may not be a good fit, govCloud and commercial cloud solutions (e.g., AWS, Azure) are used.
 - Open source databases - applications take advantage of open source databases (e.g., PostgreSQL, MySQL).
 - Required meta tools - applications use Digital Analytics Program, USWDS, and Search.gov where possible and in accordance with the IDEA Act.
