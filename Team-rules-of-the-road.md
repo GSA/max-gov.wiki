@@ -17,7 +17,7 @@
 -   Designate and assign actions within agenda document
 -   Rotate note taking duties within the team
 -   Add a note taker assignment to each agenda
--   Develop some note taker guidelines (link these)
+-   Develop some note taker guidelines
 -   Capture action items
 -   It’s OK for meetings to end early
 -   Start and finish as close to on time as possible.
