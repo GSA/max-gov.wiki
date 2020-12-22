@@ -15,5 +15,5 @@ All applications built for MAX.gov and more generally in TTS should to these gui
 # Supporting resources
 The following are supporting resources summarized by TTS development guidelines. Each resource includes details to various facets of engineering, software development, and shipping product.
 - [TTS Handbook](https://handbook.tts.gsa.gov/) - a more general guide pertaining to employment operations and permissible tools to use. 
-- [TTS Engineering Practices Guide](https://engineering.18f.gov/) - provides a high-level overview of engineering practices within 18F and TTS more broadly.
-- [TTS Before You Ship](https://before-you-ship.18f.gov/) - provides specific processes and facets of development for shipping product.
+- [TTS Engineering Practices Guide](https://engineering.18f.gov/) - part of the 18F guides and provides a high-level overview of engineering practices within 18F and TTS more broadly. Parts discuss the organization's position on being open by default, cloud first, etc.
+- [TTS Before You Ship](https://before-you-ship.18f.gov/) - provides specific processes and facets of development for shipping product. This guides a more in-depth look into application development with coding languages, CI practices, and automated testing.
