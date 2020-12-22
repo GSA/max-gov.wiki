@@ -3,7 +3,7 @@ The U.S. Federal government has a long history with computers and software, spec
 In 2016, the White House issued the [Federal Source Code Policy](https://www.whitehouse.gov/sites/whitehouse.gov/files/omb/memoranda/2016/m_16_21.pdf
 ) directing federal agencies to 1) publish an agency source code policy, 2) update acquisition language to capture new custom code developed by contractors, and 3) create a software inventory and publish 20% as OSS. As new government organizations began, such as 18F and digital service teams, it became clear that being _open by default_ was a compelling approach to being efficient, transparent, and allowed for reducing financial burden to agencies and the taxpayer.
 
-# Open source by default
+# Our beliefs of being Open by Default
 
 TTS including the MAX.gov program develops software with an _open by default_ approach. This means that all software products begin with a public repository of code and supporting material unless there is documented justification not to do so.
 
