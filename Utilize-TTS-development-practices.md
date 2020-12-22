@@ -7,7 +7,7 @@ All applications built for MAX.gov and more generally in TTS should adhere to th
 - Required meta tools - applications use Digital Analytics Program, USWDS, and Search.gov where possible and in accordance with the IDEA Act.
 - 508 compliance - all government applications are required by law to be accessible by citizens and apps should use automated accessibility (a11y) tools ideally built in to the deployment process (e.g., pa11yCI).
 - App security - all internal GSA applications are required to meet regularly-timed GSA security requirements including obtaining Authorities to Operate (ATO) and Systems Security Planning (SSP). Applications being used across government will most likely need FedRamp approval.
-- Digital service delivery - applications should be developed with consideration for Agile, Product Management, User Experience, and the like. (Note: See [18F Guides](https://18f.gsa.gov/guides/) for a more in-depth review of digital service delivery.)
+- Digital service delivery - applications should be developed with consideration for Agile, Product Management, User Experience, etc. (Note: See [18F Guides](https://18f.gsa.gov/guides/) and the [US Digital Service Playbook](https://playbook.cio.gov/) for an in-depth review of digital service delivery.)
 
 # TTS Handbook
 https://handbook.tts.gsa.gov/
