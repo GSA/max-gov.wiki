@@ -2,11 +2,11 @@ TTS is an open by default, cloud-first, modern software development organization
 
 All applications built for MAX.gov and more generally in TTS should adhere to these guidelines.
 - Programming languages - the three most common languages in TTS are JavaScript, Python, and Ruby. Secondary languages include Java and Go.
-- Version control - for version control of source code, teams should use git and GitHub. Git assists with using standard commands while GitHub provides the environment to host versioned code in the open. GitHub also allows for continuous integration with automated testing.
-- Cloud hosting - for cloud-based hosting and static sites, the place to begin is with TTS products of Cloud.gov and Federalist. Where the TTS tools may not be a good fit, teams can look to the broader govCloud and commercial cloud solutions (e.g., AWS, Azure).
-- Required meta tools - all teams should use Digital Analytics Program, USWDS, and Search.gov where possible.
-- 508 compliance - in adherence to apps needing to be accessible by all citizens, teams should use automated accessibility (a11y) tools.
-- App security - all internal GSA applications will be required to meet regularly-timed GSA security requirements including obtaining Authorities to Operate and Systems Security Planning. Applications being used across government will most likely need to obtain FedRamp approval.
+- Version control - source code version control is completed with git and GitHub. Git assists with using standard commands while GitHub provides the environment to host versioned code in the open. GitHub also allows for continuous integration with automated static, dependency, and accessibility testing.
+- Cloud hosting - all applications utilize cloud-based hosting through Cloud.gov and Federalist. Where the TTS tools may not be a good fit, govCloud and commercial cloud solutions (e.g., AWS, Azure) are used.
+- Required meta tools - applications use Digital Analytics Program, USWDS, and Search.gov where possible and in accordance with the IDEA Act.
+- 508 compliance - all apps are required by law to be accessible by citizens and apps should use automated accessibility (a11y) tools ideally built in to the deployment process (e.g., pa11yCI).
+- App security - all internal GSA applications will be required to meet regularly-timed GSA security requirements including obtaining Authorities to Operate (ATO) and Systems Security Planning (SSP). Applications being used across government will most likely need FedRamp approval.
 
 # TTS Handbook
 https://handbook.tts.gsa.gov/
