@@ -1,6 +1,6 @@
 TTS is an open by default, cloud-first, modern software development organization. Applications are deployed with continuous improvements and automated static code, dependency, and accessibility testing, along with use of TTS meta-tools for web analytics, design, and discoverability. This section begins with specific guidelines for engineering and shipping product. It then moves to a brief section of supporting resources.
 
-# Application engineering guidelines
+# Application development guidelines
 
 All applications built for MAX.gov and more generally in TTS should to these guidelines.
 - Programming languages - the three most common application languages are JavaScript, Python, and Ruby.
@@ -13,7 +13,7 @@ All applications built for MAX.gov and more generally in TTS should to these gui
 - Digital service delivery - applications are developed with consideration for Agile, Product Management, User Experience, etc. (Note: See [18F Guides](https://18f.gsa.gov/guides/) and the [US Digital Service Playbook](https://playbook.cio.gov/) for an in-depth review of digital service delivery.)
 
 # Supporting resources
-The following are TTS engineering guidelines supporting resources. Each resource includes many details to various facets of engineering, software development, and shipping product.
-- [TTS Handbook](https://handbook.tts.gsa.gov/)
-- [TTS Engineering Practices Guide](https://engineering.18f.gov/)
-- [TTS Before You Ship](https://before-you-ship.18f.gov/)
+The following are supporting resources summarized by TTS development guidelines. Each resource includes details to various facets of engineering, software development, and shipping product.
+- [TTS Handbook](https://handbook.tts.gsa.gov/) - this is a more general guide pertaining to employment operations and permissible tools to use. 
+- [TTS Engineering Practices Guide](https://engineering.18f.gov/) - this provides a high-level overview of engineering practices within 18F and TTS more broadly.
+- [TTS Before You Ship](https://before-you-ship.18f.gov/) - this provides specific processes and facets of development for shipping product.
