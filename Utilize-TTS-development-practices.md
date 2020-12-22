@@ -2,7 +2,7 @@ TTS is an open by default, cloud-first, modern software development organization
 
 # Application engineering guidelines
 
-All applications built for MAX.gov and more generally in TTS should adhere to these guidelines.
+All applications built for MAX.gov and more generally in TTS should to these guidelines.
 - Programming languages - the three most common languages in TTS are JavaScript, Python, and Ruby. Secondary languages include Java and Go.
 - Version control - source code version control is completed with git and GitHub. Git assists with using standard commands while GitHub provides the environment to host versioned code in the open. GitHub also allows for continuous integration with automated static, dependency, and accessibility testing.
 - Cloud hosting - all applications utilize cloud-based hosting through Cloud.gov and Federalist. Where the TTS tools may not be a good fit, govCloud and commercial cloud solutions (e.g., AWS, Azure) are used.
