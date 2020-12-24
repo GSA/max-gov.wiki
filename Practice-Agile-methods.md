@@ -20,7 +20,7 @@ Scrum in Agile is a process that allows software development teams to focus on d
 
 ### Kanban in Agile
 
-Kanban is Japanese for “visual signal” or “card.” Kanban is a part of the Lean approach, where the system’s highly visual nature allows teams to communicate more easily on what work needed to be done and when. It also standardizes cues and refines processes, which helps to reduce waste and maximize value. Similarly to a scrum sprint board, Kanban tracks ‘to do – Doing – done’ activities, but it limits them by the number of ‘work in progress’ activities (the number is defined by the team manager and cannot be exceeded).
+Kanban is Japanese for “visual signal” or “card.” Kanban is a part of the Lean approach, where the system’s highly visual nature allows teams to communicate more easily on what work needed to be done and when. It also standardizes cues and refines processes, which helps to reduce waste and maximize value. Similar to a scrum sprint board, Kanban tracks ‘to do – Doing – done’ activities, but it limits them by the number of ‘work in progress’ activities (the number is defined by the team manager and cannot be exceeded).
 
 There are four fundamental Kanban principles:
 
@@ -31,9 +31,9 @@ There are four fundamental Kanban principles:
 
 The MAX.GOV team could adopt either Scrum and/or Kanban for various initiatives. The product development teams will follow the scrum approach, whereas the program management team will follow the Kanban approach.
 
-## MAX.GOV Transition Agile Approach
+## MAX.GOV PMO team Agile Approach
 
-The MAX.GOV PMO team will strictly follow the agile approach for self-organization, team building, and transparency. The core principle is to use thinking that applies “Lean” concepts in the environment. The key focus of the team's Lean approach is to:
+The MAX.GOV PMO team will strictly follow the [suggested agile processes](https://github.com/GSA/max-gov/wiki/Suggested-Agile-processes) for self-organization, team building, and transparency. The core principle is to use thinking that applies “Lean” concepts in the environment. The key focus of the team's Lean approach is to:
 
 * Eliminate waste from processes
 * Minimize Business non-value added activities
@@ -54,7 +54,7 @@ The MAX.GOV PMO team's approach is to implement a proven project management meth
 * A set of engineering best practices that allow for rapid delivery of high-quality products (via. well-executed project initiatives)
 * A business approach that aligns development with customer needs and company goals
 
-## How Agile enables faster development and delivery
+## How Agile enables faster development and delivery?
 
 _Continuous iteration._
 
@@ -64,7 +64,7 @@ In one sentence: Agile is a project management methodology that breaks down larg
 
 Agile is defined by a series of sprints, short iterations usually lasting a few weeks. Each sprint has a clear, pre-determined set of deliverables. At each sprint’s conclusion, a product (in some stage of final production) is delivered. This product is introduced for feedback from stakeholders and other users. Any deliverable not completed in a specific sprint often gets reprioritized — and sometimes pushed to a future sprint. The idea/goal is to deliver value quickly and frequently to the customer.
 
-With more focus on continuous improvement, agile project management beats the traditional linear way of managing projects as well as developing products and services. Agile approach uses a series of some shorter product development cycles for great project success. This project management style allows for continuous integration, rapid development, and continuous delivery.
+With more focus on continuous improvement, agile project management beats the traditional linear way of managing projects as well as developing products and services. Agile approach uses a series of shorter product development cycles for great project success. This project management style allows for continuous integration, rapid development, and continuous delivery.
 
 Agile project management lets cross-functional teams work on pieces of projects, solve problems, and move projects forward in shorter phases. This way, teams can iterate more quickly and give more frequent updates. With the agile methodology, there’s a higher level of quality improvements on an incremental basis rather than waiting to distribute the finished projects. According to a [pwc report](https://www.pwc.com/gx/en/actuarial-insurance-services/assets/agile-project-delivery-confidence.pdf), agile projects are 28% more successful than traditional methodologies.
 
@@ -75,7 +75,7 @@ Agile has many advantages to enable faster development and delivery, including, 
 * **Flexibility:** Agile — by definition — means the ability to move quickly and easily. Agile is all about accommodating the change.
 * **Feedback:** Due to the speed at which sprints occur, there is a constant feedback loop. Testing happens much quicker. Mistakes, if they happen, are realized and corrected much faster.
 
-## The Benefits: Why the Agile Methodology Rocks
+## The Benefits: Why the Agile Methodology Rocks?
 
 Agile was initially developed for the software industry in order to improve and streamline the development process in a bid to quickly identify and adjust for defects and issues. It offers a way for teams and developers to deliver a better project, faster, through short, iterative sprints/sessions. Agile is an excellent fit for the MAX.GOV PMO transition team which is looking to transform the way we manage projects and operate in general. Here’s why the agile methodology is beneficial:
 
