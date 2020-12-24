@@ -29,17 +29,17 @@ There are four fundamental Kanban principles:
 * Measure and optimize the flow, collect metrics, predict future problems.
 * Aim for continuous improvement as the result of the analysis.
 
-The MAX.GOV team could adopt either Scrum and/or Kanban for various project initiatives within this initiative. The product development teams will follow the scrum approach, whereas certain operational support teams follow the Kanban approach.
+The MAX.GOV team could adopt either Scrum and/or Kanban for various projects within this initiative. The product development teams will follow the scrum approach, whereas certain operational support tasks/teams follow the Kanban approach.
 
 ## MAX.GOV Transition Agile Approach
 
-The MAX.GOV transition team will strictly follow the agile approach. The core principle is to use thinking that applies “Lean” concepts in the environment. The key focus of the team's Lean approach is to:
+The MAX.GOV PMO team will strictly follow the agile approach. The core principle is to use thinking that applies “Lean” concepts in the environment. The key focus of the team's Lean approach is to:
 
 * Eliminate waste from processes
 * Minimize Business non-value added activities
 * Maximize added value from the consumer’s perspective
 
-The MAX.GOV team will follow the below basic foundation of Agile practices:
+The MAX.GOV PMO team will follow the below basic foundation of Agile practices:
 
 * Empiricism – Ability to perform, stop, reflect, improve, and continue in a step-by-step process in efforts to increase productivity
 * Prioritization – Deliver work based on value to the business
@@ -47,7 +47,7 @@ The MAX.GOV team will follow the below basic foundation of Agile practices:
 * Time-Boxing – The team is required to complete the assigned tasks within the defined timelines.
 * Collaboration – The team commits to delivering the final products within the given timelines, which will encourage cross-team collaboration and ingenuity in completing the tasks.
 
-The team's approach is to implement a proven project management methodology that encourages the following key concepts:
+The MAX.GOV PMO team's approach is to implement a proven project management methodology that encourages the following key concepts:
 
 * Frequent inspection and adaptation
 * A leadership philosophy that encourages teamwork, self-organization, and accountability
