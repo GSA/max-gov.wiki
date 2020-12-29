@@ -2,7 +2,7 @@
 
 ## MAX.gov principles
 - [Self vs. managed services](https://github.com/GSA/max-gov/wiki/Self-vs-managed-services)
-- [Product vs. project focus](https://github.com/GSA/max-gov/wiki/Product-vs-project-focus)
+- [Product vs. project mindset](https://github.com/GSA/max-gov/wiki/Product-vs-project-mindset)
 - [Practice Agile methods](https://github.com/GSA/max-gov/wiki/Practice-Agile-methods)
 - [Open source by default](https://github.com/GSA/max-gov/wiki/Open-source-by-default)
 - [Utilize TTS development practices](https://github.com/GSA/max-gov/wiki/Utilize-TTS-development-practices)
