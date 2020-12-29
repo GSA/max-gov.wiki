@@ -46,7 +46,7 @@ Crucially, when problems arise (and don’t kid yourself, they always will arise
 
 ## The Right Way
 
-_So how do we do that? How do keep a product focus?_
+_So how do we do that? How do we keep a product focus?_
 
 All products and product management involve some level of project management. We have to keep things moving along and it is (unfortunately) unrealistic to assume that we can work in an environment where our stakeholders and partners won’t expect some dates or commitments. The key is to make commitments and project plans only at a point when we can do it with a high degree of confidence. So rather than committing to a specific path beforehand, we commit once we’ve validated what we’re doing and have had a chance to really understand what it will take. Often that is a sprint or two into the work. That may feel really late in the process, but it is at the point when estimates and plans can actually mean something. This type of commitment is considered a “high-integrity commitment.” We allow teams time to do proper discovery and research before asking for commitments.
 
