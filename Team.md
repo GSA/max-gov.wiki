@@ -9,7 +9,8 @@
 | Joseph Castle        | MAX.gov Transition PMO Technical Lead 
 | Kishore Kakani    | MAX.gov Transition PMO Chief Architect   
 | Evan Isaacs       | MAX.gov Transition PMO Support           
-| Laurie Kontopidis | MAX.gov Transition PMO Support           
+| Laurie Kontopidis | MAX.gov Transition PMO Support
+| Claire Bukovac    | MAX.gov Transition PMO Support               
 
 ## OMB MAX.gov PMO
 
