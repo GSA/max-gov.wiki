@@ -25,9 +25,9 @@ Current MAX.gov Slack channels include:
 * acq-max-transition-implementation 🔒 - Discussion location for MAX.gov transition acquisition activities.
 * max-gov-dev - Webhook output from GitHub with development repo activities.
 * max-gov-shared - Shared channel between OMB MAX.gov PMO and GSA TTS PMO. (Note: OMB does not have access to TTS Slack at this time.)
-* **max-gov-team** - This is the one team channel where all MAX.gov team members should participate. It is a MAX.gov team channel to discuss daily happenings among team members. Open to all TTS for helpful input and transparency.
-* omb-max-integration - MAX.gov migration channel for general discussion with TTS member regarding the migration of MAX to GSA.
-* omb-max-migration-private 🔒 - For sensitive conversations around OMB MAX coming to TTS. For everything else, please use #omb-max-migration.
+* **max-gov** - This is the one team channel where all MAX.gov team members should participate. It is a MAX.gov team channel to discuss daily happenings among team members. Open to all TTS for helpful input and transparency.
+* max-gov-offtopic - MAX.gov migration channel for general discussion with team members that are offtopic so we don't clutter the main channel with our banter.
+* max-gov-private 🔒 - For sensitive conversations around OMB MAX coming to TTS. For everything else, please use #omb-max-migration.
 
 # Trello
 
