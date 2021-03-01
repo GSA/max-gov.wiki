@@ -1,8 +1,16 @@
 Here is a listing of tools we use for creating our suite of shared services.
 
+# Max.gov Community Workspace
+
+The [MAX.gov Program Management Office Transition - Home Page](https://community.max.gov/display/MAXDEV/MAX.gov+Program+Management+Office+Transition+-+Home+Page) will be the Home Page for MAX.gov Program Management Office (PMO) Transition, used as a central coordination tool for OMB and GSA the planning and execution for the transition/migration of MAX.gov Shared Services from OMB to GSA.
+
+### Tips
+- Click on `Edit in Browser` rather than `View` so the document opens in another tab rather than downloads
+
+
 # GitHub
 
-[GitHub](https://github.com/) is "how people build software." It is a product with many features for developers and non-developers alike, and is one of the most used source code versioning solutions on the market. It allows for social coding through open source software, provides integration to other development and communication platforms, provides tools for projects and developers alike, and is supported by the GSA GitHub team. Furthermore, GitHub is FedRamped which means it is a secure platform for all federal agencies to use.
+[GitHub](https://github.com/) is a software version control tool to manage source code repositories. It is a product with many features for developers and non-developers alike, and is one of the most used source code versioning solutions on the market. It allows for social coding through open source software, provides integration to other development and communication platforms, provides tools for projects and developers alike, and is supported by the GSA GitHub team. Furthermore, GitHub has an Agency FedRAMP Tailored which means it has gone through an Assessment and Authorization process that any agency is able to leverage.
 
 ## Getting started with GitHub
 
