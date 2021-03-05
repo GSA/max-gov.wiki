@@ -18,7 +18,6 @@
 
 ## Google Drive
 * Google Drive with [PMO Name]
-## Google Drive
 * Google Drive with [PMO Name] - Limited Access
 
 ## Mural
