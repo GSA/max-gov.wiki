@@ -3,14 +3,10 @@ As the MAX.gov Transition PMO continues to grow, new team members will join and 
 # Important Documents Overview
 For new team members, the following materials provide a comprehensive overview into the background, context, and current state of the MAX.gov transition. Please read through these throughout the initial stages of the onboarding process to gather key insight necessary to weave into the flow of the team.
 
-**Purpose**: 
-to outline the fewest, most important materials for members of the MAX transition PMO to become familiar with 
-This document will consolidate essential information from drive, GitHub, and the MAX transition page
-
 **Guide**:
 
 _High Level Transition Overview_
-* **Interview 1 Page**: this document will be shared with Project Partner Leads (MAX.gov Customers) to brief them before holding in depth interviews regarding their MAX.gov experience. Thus, note: this document is written for partners with their perspective in mind
+* ****: this document will be shared with Project Partner Leads (MAX.gov Customers) to brief them before holding in depth interviews regarding their MAX.gov experience. Thus, note: this document is written for partners with their perspective in mind
 * **MAX.gov Talking Points**: This document was created for internal use within TTS to answer questions individuals may have regarding the MAX transition from OMB to GSA
 * **March 9th Partner Meeting**: this deck was developed to present to MAX.gov partners (customers) to provide updates regarding the transition. This deck in particular serves as a passing of the torch for partner outreach from OMB to GSA and thus served as the unofficial introduction of TTS to MAX partners.
 
