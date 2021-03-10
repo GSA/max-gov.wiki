@@ -1,6 +1,6 @@
 As the MAX.gov Transition PMO continues to grow, new team members will join and bring their experiences, skill sets, knowledge base and connections to the program. Ensuring new team members have access to needed resources will assist with understanding the culture and working norms of the team. These will assist team members to be as impactful as possible - as soon as possible.
 
-#Important Document Overview
+# Important Document Overview
 For new team members, the following materials provide a comprehensive overview into the background, context, and current state of the MAX.gov transition. Please read through these throughout the initial stages of the onboarding process to gather key insight necessary to weave into the flow of the team.
 
 Purpose: 
