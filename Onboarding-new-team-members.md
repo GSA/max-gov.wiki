@@ -6,11 +6,11 @@ For new team members, the following materials provide a comprehensive overview i
 **Guide**:
 
 _High Level Transition Overview_
-* [Interview 1 Pager](https://docs.google.com/document/d/1Kl2HEpZWPowI-MDYg68ZWx_hJAtTKVCKWduQ9EFpAbw/edit): this document will be shared with Project Partner Leads (MAX.gov Customers) to brief them before holding in depth interviews regarding their MAX.gov experience. Thus, note: this document is written for partners with their perspective in mind
+* [**Interview 1 Pager**](https://docs.google.com/document/d/1Kl2HEpZWPowI-MDYg68ZWx_hJAtTKVCKWduQ9EFpAbw/edit): this document will be shared with Project Partner Leads (MAX.gov Customers) to brief them before holding in depth interviews regarding their MAX.gov experience. Thus, note: this document is written for partners with their perspective in mind
 * **[MAX.gov Talking Points](https://docs.google.com/document/d/1yhDgU2IU_E4D0rQoEngDZyqRsS8lyqRkiKBOU9tzSx8/edit)**: This document was created for internal use within TTS to answer questions individuals may have regarding the MAX transition from OMB to GSA
 * **[March 9th Partner Meeting Deck](https://docs.google.com/presentation/d/1LpE5Os7ug3HvvN_fp0LNeCC9uw8WvfMAkFLipLPWMcw/edit#slide=id.gbc5c417be0_1_38)**: this deck was developed to present to MAX.gov partners (customers) to provide updates regarding the transition. This deck in particular serves as a passing of the torch for partner outreach from OMB to GSA and thus served as the unofficial introduction of TTS to MAX partners.
 
-_In Depth Transition Insight__
+_In Depth Transition Insight_
 * **Max Deep Dive Deck** This deck served as an in-depth, detailed update on the Max transition to TTS leadership
 * **Max Deep Dive Follow Up Deck:** This deck serves as a follow up to the above, focused on finances, customer engagement, product pilot plans, governance, and security
 * **Max Tech Deck**: this deck provides a briefing on the product solutions being considered as apart of the MAX transition process
