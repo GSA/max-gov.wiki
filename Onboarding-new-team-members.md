@@ -10,25 +10,25 @@ This document will consolidate essential information from drive, GitHub, and the
 **Guide**:
 
 _High Level Transition Overview_
-**Interview 1 Page**: this document will be shared with Project Partner Leads (MAX.gov Customers) to brief them before holding in depth interviews regarding their MAX.gov experience. Thus, note: this document is written for partners with their perspective in mind
-**MAX.gov Talking Points**: This document was created for internal use within TTS to answer questions individuals may have regarding the MAX transition from OMB to GSA
-**March 9th Partner Meeting**: this deck was developed to present to MAX.gov partners (customers) to provide updates regarding the transition. This deck in particular serves as a passing of the torch for partner outreach from OMB to GSA and thus served as the unofficial introduction of TTS to MAX partners.
+* **Interview 1 Page**: this document will be shared with Project Partner Leads (MAX.gov Customers) to brief them before holding in depth interviews regarding their MAX.gov experience. Thus, note: this document is written for partners with their perspective in mind
+* **MAX.gov Talking Points**: This document was created for internal use within TTS to answer questions individuals may have regarding the MAX transition from OMB to GSA
+* **March 9th Partner Meeting**: this deck was developed to present to MAX.gov partners (customers) to provide updates regarding the transition. This deck in particular serves as a passing of the torch for partner outreach from OMB to GSA and thus served as the unofficial introduction of TTS to MAX partners.
 
 _In Depth Transition Insight _
-**Max Deep Dive Deck:** This deck served as an in-depth, detailed update on the Max transition to TTS leadership
-**Max Deep Dive Follow Up Deck:** This deck serves as a follow up to the above, focused on finances, customer engagement, product pilot plans, governance, and security
-**Max Tech Deck**: this deck provides a briefing on the product solutions being considered as apart of the MAX transition process
+* **Max Deep Dive Deck:** This deck served as an in-depth, detailed update on the Max transition to TTS leadership
+* **Max Deep Dive Follow Up Deck:** This deck serves as a follow up to the above, focused on finances, customer engagement, product pilot plans, governance, and security
+* **Max Tech Deck**: this deck provides a briefing on the product solutions being considered as apart of the MAX transition process
 
 _Context and Background_
-**Report from GSA to senior leaders**: Phase 1 report from GSA to senior leaders. Very comprehensive, but most relevant sections include:
-Max.gov Assessment Project Summary (pages 3-4)
-Service Agreement Process (pages 9-10; focuses on OMB process for revenue collection)
-Capabilities (Just page 16)
-1.5.2.1 MAX.gov Authentication Improvement Initiative - FedHub (page 19)
-**Capabilities crosswalk**: a interesting look into the 68 Partner Agencies with an MOU between themselves and OMB showcasing which capabilities they’re utilizing 
-**MAX.gov Phase 2 Implementation Plan:** this document provides suggestions and requirements to the GSA migration team(s) that should be met when migrating components of the MAX.gov platform to GSA. The suggestions are intended to be agnostic of the chosen migration strategy for each MAX.gov component.
-**Analysis of Alternatives Documents**: This folder contains detailed Analysis of Alternatives for various MAX capabilities in search of finding the most appropriate solution
-**Max Authentication Solution**: an overview of the planned solution for Max authentication - FedHUB
+* **Report from GSA to senior leaders**: Phase 1 report from GSA to senior leaders. Very comprehensive, but most relevant sections include:
+* Max.gov Assessment Project Summary (pages 3-4)
+* Service Agreement Process (pages 9-10; focuses on OMB process for revenue collection)
+* Capabilities (Just page 16)
+* 1.5.2.1 MAX.gov Authentication Improvement Initiative - FedHub (page 19)
+* **Capabilities crosswalk**: a interesting look into the 68 Partner Agencies with an MOU between themselves and OMB showcasing which capabilities they’re utilizing 
+* **MAX.gov Phase 2 Implementation Plan:** this document provides suggestions and requirements to the GSA migration team(s) that should be met when migrating components of the MAX.gov platform to GSA. The suggestions are intended to be agnostic of the chosen migration strategy for each MAX.gov component.
+* **Analysis of Alternatives Documents**: This folder contains detailed Analysis of Alternatives for various MAX capabilities in search of finding the most appropriate solution
+* **Max Authentication Solution**: an overview of the planned solution for Max authentication - FedHUB
 
 
 
