@@ -21,10 +21,10 @@ _In Depth Transition Insight _
 
 _Context and Background_
 * **Report from GSA to senior leaders**: Phase 1 report from GSA to senior leaders. Very comprehensive, but most relevant sections include:
-* Max.gov Assessment Project Summary (pages 3-4)
-* Service Agreement Process (pages 9-10; focuses on OMB process for revenue collection)
-* Capabilities (Just page 16)
-* 1.5.2.1 MAX.gov Authentication Improvement Initiative - FedHub (page 19)
+--> Max.gov Assessment Project Summary (pages 3-4)
+--> Service Agreement Process (pages 9-10; focuses on OMB process for revenue collection)
+--> Capabilities (Just page 16)
+--> 1.5.2.1 MAX.gov Authentication Improvement Initiative - FedHub (page 19)
 * **Capabilities crosswalk**: a interesting look into the 68 Partner Agencies with an MOU between themselves and OMB showcasing which capabilities they’re utilizing 
 * **MAX.gov Phase 2 Implementation Plan:** this document provides suggestions and requirements to the GSA migration team(s) that should be met when migrating components of the MAX.gov platform to GSA. The suggestions are intended to be agnostic of the chosen migration strategy for each MAX.gov component.
 * **Analysis of Alternatives Documents**: This folder contains detailed Analysis of Alternatives for various MAX capabilities in search of finding the most appropriate solution
