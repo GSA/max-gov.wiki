@@ -34,9 +34,9 @@ New team members, if joining from outside GSA, should ensure they get access to 
 
 Specifically with gaining access to the tools we use, new team members should do the following.
 - GitHub - review [Getting started with GitHub](https://github.com/GSA/max-gov/wiki/Getting-started-with-GitHub) and follow instructions for account setup and access to the GSA organization listed on GitHub.
-- Google calendar - new members should request access to the team calendar. It is primarily used to let others on the team know when you will be out of the office. Email maxtransition@gsa.gov to be added to the team calendar.
-- Slack - review the [TTS handbook for using Slack](https://handbook.tts.gsa.gov/tools/slack/) (external site). Email maxtransition@gsa.gov and a team member will complete the TTS workspace inclusion request. You will most likely obtain access to the team channel and have the ability to direct message others.
-- Trello - go to Trello.com and create a userID. Email your userID and email address used for account setup to maxtransition@gsa.gov to be added to the team boards. The account setup happens as you would typically use the commercial version of Trello.
+- Google calendar - new members should request access to the team calendar. It is primarily used to let others on the team know when you will be out of the office. Email maxgov@gsa.gov to be added to the team calendar.
+- Slack - review the [TTS handbook for using Slack](https://handbook.tts.gsa.gov/tools/slack/) (external site). Email maxgov@gsa.gov and a team member will complete the TTS workspace inclusion request. You will most likely obtain access to the team channel and have the ability to direct message others.
+- Trello - go to Trello.com and create a userID. Email your userID and email address used for account setup to maxgov@gsa.gov to be added to the team boards. The account setup happens as you would typically use the commercial version of Trello.
 
 # Initial Meeting
 New team members will meet MAX.gov program staff and colleagues who are supporting the transition, either through engagement in existing meetings or through separate conversations. This introductory conversation will cover: 
