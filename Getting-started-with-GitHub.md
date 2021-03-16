@@ -1,13 +1,7 @@
 If you don&rsquo;t have a GitHub account, you must use your work email (rather than your personal email) to [sign up](https://github.com/join), as this helps us with [records retention](https://handbook.18f.gov/records-management/) and identification. If you do have a GitHub account, please [add your work email to your profile](https://github.com/settings/emails).
 
-# 1. Complete your profile
+# 1. [Complete your profile](https://handbook.tts.gsa.gov/github/#1-complete-your-profile)
 
-Include the following:
-
-- Name: Your first or first and last name.
-- Company: Your government agency. (If you also use GitHub for personal projects, consider specifying &ldquo;<code>agency</code> (work) + personal projects&rdquo; to make it clear that some of your GitHub projects may be personal in nature.)
-- Location: Your primary work location (city, state).
-- Photo: A headshot photo, or an image that is unique to you.
 
 # 2. Set up two-factor authentication
 
@@ -17,18 +11,18 @@ Include the following:
 
 - If you're using your work computer for personal projects on GitHub and want your personal email tied to those commits, you can set your GSA email as part of the global `.gitconfig`, then [override on a repository level](http://git-scm.com/book/en/v2/Customizing-Git-Git-Configuration) with your personal email, or use a tool like [karn](https://github.com/prydonius/karn). If you have both emails in your [GitHub settings](https://github.com/settings/emails), they will both be tied to your GitHub account anyway.
 
-# 3. Turn notifications on
+# 3. [Turn notifications on](https://handbook.tts.gsa.gov/github/#3-adjust-notification-settings)
 
 **[Turn notifications on](https://github.com/settings/notifications)** and adjust the settings as needed. Some people watch every repo; others only watch when they're mentioned.
 
 You will get a lot of emails when you turn notifications on. To help stem the tide, you can set up a Gmail filter to automatically archive emails from `notifications@github.com`. However, you probably want to let through those emails that contain your GitHub username or are posted to a repo you're watching. Since on GitHub, each repo is considered its own mailing list, checking for that identifier is one reliable way to allow these notifications through. For example, if the repo name in GitHub is `18F/calc`, the mailing list will be `calc.18F.github.com`. You can also find this by opening an email from the desired repo, clicking the "more info" arrow in the "To" field, and copying the bracketed address in the "mailing list" field. Adding `list:(calc.18F.github.com)` to your filter's exceptions will allow any issues posted to that repo to reach your inbox.
 
 # 4. Get added to the GSA Github org (GSA Employees and current GSA Contractors only)
-Once your GSA ENT and GitHub accounts are setup, send an email to `gsa-github.support@gsa.gov` to request that you be added to the GSA GitHub Org. You should also send an email to maxtransition@gsa.gov in case the GSA GitHub team needs approval.
+Once your GSA ENT and GitHub accounts are setup, send an email to `gsa-github.support@gsa.gov` to request that you be added to the GSA GitHub Org. You should also send an email per the [GSA GitHub Guide](https://github.com/GSA/GitHub-Administration) to maxtgov@gsa.gov in case the GSA GitHub team needs approval.
 
 # 5. Get added to the MAX.gov repo
 
-After you receive your invite to join the GSA org on GitHub and complete this task, send your GitHub username to [max@gsa.gov](mailto:max@gsa.gov). We'll add you as a contributor to the repos you need access (~24hrs) and then you should receive a confirmation email. 
+After you receive your invite to join the GSA org on GitHub and complete this task, send your GitHub username to [maxgov@gsa.gov](mailto:maxgov@gsa.gov). We'll add you as a contributor to the repos you need access (~24hrs) and then you should receive a confirmation email. 
 
 # 6. Add your name to our Wiki
 We have a Wiki where we document the processes that we use to get things done as a team.
