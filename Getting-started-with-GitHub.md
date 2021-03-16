@@ -26,7 +26,7 @@ After you receive your invite to join the GSA org on GitHub and complete this ta
 
 # 6. Add your name to our Wiki
 We have a Wiki where we document the processes that we use to get things done as a team.
-Please add your name to the [TEAM section on the homepage of the Wiki](https://github.com/GSA/max-gov/wiki).
+Please add your name to the [TEAM section on the homepage of the Wiki](https://github.com/GSA/max-gov/wiki/Team).
 
 ---
 
