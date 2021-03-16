@@ -7,6 +7,7 @@
 | -------------     | -------------     
 | Jeff Shultz       | MAX.gov Transition PMO Program Lead 
 | Joseph Castle        | MAX.gov Transition PMO Technical Lead 
+| Alyssa Feola      | MAX.gov PMO Security Lead  
 | Kishore Kakani    | MAX.gov Transition PMO Chief Architect   
 | Evan Isaacs       | MAX.gov Transition PMO Support           
 | Laurie Kontopidis | MAX.gov Transition PMO Support
