@@ -16,7 +16,7 @@ _In Depth Transition Insight_
 * **[MAX Tech Deck](https://docs.google.com/presentation/d/11QgZQG1VMg3GyGpKvlntwduaEDY-iQ9UyYZP8qaL8EI/edit#slide=id.p1)**: this deck provides a briefing on the product solutions being considered as apart of the MAX transition process
 
 _Context and Background_
-* **[Deport from GSA to Senior Leaders](https://community.max.gov/download/attachments/1594822673/MAX%20Phase%201%20Assessment%20Report%20May%202020.pdf?version=1&modificationDate=1590064210816&api=v2)**: Phase 1 report from GSA to senior leaders. Very comprehensive, but most relevant sections include:
+* **[Report from GSA to Senior Leaders](https://community.max.gov/download/attachments/1594822673/MAX%20Phase%201%20Assessment%20Report%20May%202020.pdf?version=1&modificationDate=1590064210816&api=v2)**: Phase 1 report from GSA to senior leaders. Very comprehensive, but most relevant sections include:
   * --> Max.gov Assessment Project Summary (pages 3-4)
   * --> Service Agreement Process (pages 9-10; focuses on OMB process for revenue collection)
   * --> Capabilities (Just page 16)
