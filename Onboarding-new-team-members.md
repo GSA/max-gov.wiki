@@ -25,6 +25,7 @@ _Context and Background_
 * **[MAX.gov Phase 2 Implementation Plan](https://docs.google.com/document/d/1R5pa0pGyFRXThDQe0-rVR_z1WOSS-TDCSLb3SpUKakw/edit)** this document provides suggestions and requirements to the GSA migration team(s) that should be met when migrating components of the MAX.gov platform to GSA. The suggestions are intended to be agnostic of the chosen migration strategy for each MAX.gov component.
 * **[Analysis of Alternatives Documents](https://drive.google.com/drive/folders/1bbUhzm4ScgyGqFw5nHf5MQy8nyJNRfoz)**: This folder contains detailed Analysis of Alternatives for various MAX capabilities in search of finding the most appropriate solution
 * **[MAX Authentication Solution](https://documents.max.gov/community-pages/_layouts/15/WopiFrame2.aspx?sourcedoc=%7B6C4F83E9-A584-4E51-B848-94169EA52584%7D&action=edit)**: an overview of the planned solution for Max authentication - FedHUB
+* **[MAX.gov Comms Content/Style Guide](https://docs.google.com/document/d/1fzrc5aL4Wybzc1IjJzRcIHZ5X9BMNwSUIPTLE8A3l6E/edit?usp=sharing)**: a living document to track our style preferences for external communications 
 
 
 
