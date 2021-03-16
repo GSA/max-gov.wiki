@@ -1,1 +1,1 @@
-📩 Questions? Email [maxtransition@gsa.gov](mailto:maxtransition@gsa.gov).
+📩 Questions? Email [maxgov@gsa.gov](mailto:maxgov@gsa.gov).
