@@ -1,10 +1,8 @@
-(updated on 3/12/2021)
+(updated on 3/29/2021)
 
 Team philosophy pertaining to work - meetings vs. deliverables:
 
-The Max.gov team should approach work with considering valuable deliverables to the team and consumers of our products. Similar to GitHub's mantra of "Always Be Shipping," this means we should be focused on what to produce to move the product/program forward including documents, presentations, code releases (soon enough), etc. With any product/program with a lot of visibility, there are often a lot of touch points resulting in a lot of meetings but little to no real impact or deliverable. At the fore of the team while participating in a bunch of meetings, there should be consideration to the intended outcome in deliverable form that helps the team with "what I am doing" and progresses the program/product forward.
-
-Each person working on the product/program is a SME in their area. Therefore, team members should consider how to provide impact on the program/product to make it progress and be the authoritative source when questions arise. This comes with the help of leadership for strategic/tactical direction too. Summarily, it's not that valuable to have a bunch of meetings, rather it's more valuable that those meetings support the deliverable and the deliverable should be the focus.
+The Max.gov team approaches work with considering valuable deliverables to the team and consumers of our products. Similar to GitHub's mantra of "Always Be Shipping," the Max.gov team is focused on what to produce to move the product/program forward including documents, presentations, code releases (soon enough), etc. With any product/program with high visibility, there are often a lot of touch points resulting in many meetings but little to no deliverables. At the fore of the team while participating in a bunch of meetings, there should be consideration to the intended outcome in deliverable form that helps the team with "what I am doing" and progresses the program/product forward.
 
 In daily Stand Ups:
 
